@@ -1,11 +1,11 @@
-FGUPD1 MEYCIQDePp9zmtRwGUfYSry8I+QNnxBRvCaERocgQLvbAK0ttwIhANgD6tty1g6X+7HbL3K5rfEH6cYsBGSK5+AUkFyhkSWz
+FGUPD1 MEUCIQDBSSv2tX8Ew60Lky1Sl8WDXIorQz7FBBWXqa7ZA7WtTQIgXfMjOWu/8voVV7QVihr7M5IyTlDFVzOIBivcwD7Lcrg=
 {
  "id": "furryguns.multiplayer",
- "version": "0.16.0",
+ "version": "0.16.1",
  "netver": "0.12.0",
- "zip": "h3mp2-0.16.0.zip",
- "size": 925509,
- "sha256": "fe1f640ac924fef11e8e164fde370724a00897994b1ab70c4223f6af1d305278",
- "notes": "ModNet: other mods can sync over Multiplayer. First one: Hand Webs 0.2.0 (webs, flips).",
+ "zip": "h3mp2-0.16.1.zip",
+ "size": 927570,
+ "sha256": "78124f2415920bf5df18c12a3c57203c957720ace8ebc7003a9005cfda1aea52",
+ "notes": "ModNet safe for many mods (size budget); update check never misses a new release.",
  "date": "2026-12-12"
 }

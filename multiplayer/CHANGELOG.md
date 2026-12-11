@@ -2,10 +2,16 @@
 
 Newest first. Every version stays downloadable as `h3mp2-<version>.zip` in this folder.
 
+## 0.16.1 (2026-12-12)
+
+- ModNet is safe for many mods at once: all mods together get at most 1200 characters per position update. When they ask for more, they take turns, so no message can grow big enough to drop a player.
+- The update check always gets the newest update file. Before, GitHub's 5-minute cache could hide a release that had just come out.
+- MODNET.txt: how to keep a mod compatible when players have different versions of it, and the current limits (NET.mp.limits).
+- Plays with 0.12.0 to 0.16.0.
+
 ## 0.16.0 (2026-12-12)
 
-- ModNet: other mods can now sync over Multiplayer without Multiplayer knowing about them. A mod opens a channel; Multiplayer carries its small state with the position updates (and one-off messages), and the mod draws the other players' copies itself. MODNET.txt in the ZIP explains how to use it.
-- First mod to use it: Spider Powers - Hand Webs 0.2.0. Other players see your webs (they fly out, sag and splat where they stick) and your leans and flips (your body tilts with them).
+- ModNet: other mods can now sync over Multiplayer without being part of it. A mod opens a channel; Multiplayer carries its small state with the position updates (and one-off messages), and the mod draws the other players' copies itself. MODNET.txt in the ZIP explains how to use it.
 - Players without a mod, or with an older Multiplayer, simply do not see that mod's things; nothing else changes.
 - Cost: nothing while no mod sends anything; a few dozen bytes per position update while one does.
 - Plays with 0.12.0 to 0.15.3.
