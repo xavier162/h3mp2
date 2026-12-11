@@ -1,0 +1,11 @@
+FGUPD1 MEQCIDCHYPsRwO9kZ/SL4UAZh2L/zS0+xHfBGt4Tg5oj/0wAAiA3c0Zgu7/B8LKofCD6R9gb1w/uibrqMdwtGhIQjVCTLQ==
+{
+ "id": "furryguns.multiplayer",
+ "version": "0.15.3",
+ "netver": "0.12.0",
+ "zip": "h3mp2-0.15.3.zip",
+ "size": 907553,
+ "sha256": "3375fa1077bd14861a8e8cbe79db3aeb1ffa07b8ea41a3f4a1c9041deda71f11",
+ "notes": "Online updates: new versions show on the Online page",
+ "date": "2026-12-11"
+}
