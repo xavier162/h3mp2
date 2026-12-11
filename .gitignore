@@ -1,0 +1,4 @@
+# never commit signing keys
+*PRIVATE*
+*.pem
+*.key

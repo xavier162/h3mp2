@@ -1,0 +1,11 @@
+# h3mp2
+
+Online updates for a VR multiplayer mod (by xavier).
+
+Headsets with the mod (0.15.3 or later) check `multiplayer/update.json` once per game start. When it lists a newer
+version, the mod's Online page offers it; nothing installs until the player taps Update twice.
+
+- `multiplayer/update.json` - the newest version: its number, the ZIP name, size and SHA-256. The first line is a
+  signature; the mod ignores the file unless it was signed with the developer's key.
+- `multiplayer/h3mp2-<version>.zip` - the mod (stored, uncompressed ZIP). To install it by hand, use the game's Mods
+  page (Import ZIP).
