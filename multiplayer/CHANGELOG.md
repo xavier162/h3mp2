@@ -2,6 +2,11 @@
 
 Newest first. Every version stays downloadable as `h3mp2-<version>.zip` in this folder.
 
+## 0.16.2 (2026-12-12)
+
+- Fixed a cause of random game crashes, often when the headset paused or a minute or so after the game started. Multiplayer talks to Android's Java for voice chat, pictures and update checks, and the online service (EOS) does too; the way those calls were made could leave the game in a broken state that crashed it later. All of them are made the safe way now.
+- Plays with 0.12.0 to 0.16.1.
+
 ## 0.16.1 (2026-12-12)
 
 - ModNet is safe for many mods at once: all mods together get at most 1200 characters per position update. When they ask for more, they take turns, so no message can grow big enough to drop a player.

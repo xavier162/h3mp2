@@ -1,11 +1,11 @@
-FGUPD1 MEUCIQDBSSv2tX8Ew60Lky1Sl8WDXIorQz7FBBWXqa7ZA7WtTQIgXfMjOWu/8voVV7QVihr7M5IyTlDFVzOIBivcwD7Lcrg=
+FGUPD1 MEUCIQCDp1IgYu7OCKwwdgHNUChfmN5ohCtosq+JJltQ9AHSfwIgfuvqvx5oLssFh514P604+7qlP+yPpxQbXqpXA/ltllQ=
 {
  "id": "furryguns.multiplayer",
- "version": "0.16.1",
+ "version": "0.16.2",
  "netver": "0.12.0",
- "zip": "h3mp2-0.16.1.zip",
- "size": 927570,
- "sha256": "78124f2415920bf5df18c12a3c57203c957720ace8ebc7003a9005cfda1aea52",
- "notes": "ModNet safe for many mods (size budget); update check never misses a new release.",
+ "zip": "h3mp2-0.16.2.zip",
+ "size": 926943,
+ "sha256": "5a825f0a2c47ee4517492dc754af3cc17cb8ce43699a23118e86e20560a214c5",
+ "notes": "Crash fix: random crashes (often when the headset paused) are fixed.",
  "date": "2026-12-12"
 }
