@@ -9,3 +9,10 @@ version, the mod's Online page offers it; nothing installs until the player taps
   signature; the mod ignores the file unless it was signed with the developer's key.
 - `multiplayer/h3mp2-<version>.zip` - the mod (stored, uncompressed ZIP). To install it by hand, use the game's Mods
   page (Import ZIP).
+
+<!-- versions -->
+All versions (newest first; what changed: [multiplayer/CHANGELOG.md](multiplayer/CHANGELOG.md)):
+
+- [0.16.0](multiplayer/h3mp2-0.16.0.zip)
+- [0.15.3](multiplayer/h3mp2-0.15.3.zip)
+<!-- /versions -->
