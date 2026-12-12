@@ -2,6 +2,12 @@
 
 Newest first. Every version stays downloadable as `h3mp2-<version>.zip` in this folder.
 
+## 0.17.2 (2026-12-12)
+
+- One more official mod: a copy that uses its name with other files is tagged CHANGED COPY and can never replace your official copy.
+- The newest released official mods are on the built-in list too, so they show OFFICIAL even in a room whose host has an older version.
+- Plays with 0.12.0 to 0.17.1.
+
 ## 0.17.1 (2026-12-12)
 
 - One more official mod: a copy that uses its name with other files is tagged CHANGED COPY and can never replace your official copy.

@@ -1,11 +1,11 @@
-FGUPD1 MEYCIQCJdKmW65q+ZtBGUd5/WY9avq8HHumIhczHat6p7naOygIhAIa5pqS1Zb7bfrXRF22Ar6bHyuoSSsazBGm5sNaN6eLA
+FGUPD1 MEUCIQDpVPD8bd4TbHqGyzoGPA0yVFNZC9wdS4G06Q6p3EralwIgAnWjN13pKrN7eJ42kyIvifElKdhUVVP6MerBfybbKgQ=
 {
  "id": "furryguns.multiplayer",
- "version": "0.17.1",
+ "version": "0.17.2",
  "netver": "0.12.0",
- "zip": "h3mp2-0.17.1.zip",
- "size": 949383,
- "sha256": "5dd0dfea370f5664e1c9034656c3d133b6277b23016e4551a4ff8e0b35996fb2",
- "notes": "Safer room mods: one more official mod, official tags with older hosts",
+ "zip": "h3mp2-0.17.2.zip",
+ "size": 950282,
+ "sha256": "761975554efcfb7b75b37ec1d963afe5163625ad7d29da98ac2f5ed31b59962f",
+ "notes": "One more official mod; newest official releases listed. Plays with 0.12.0-0.17.1.",
  "date": "2026-12-12"
 }
