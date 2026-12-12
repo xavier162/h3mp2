@@ -2,6 +2,22 @@
 
 Newest first. Every version stays downloadable as `h3mp2-<version>.zip` in this folder.
 
+## 0.18.0 (2026-12-12)
+
+- Downed, not dead: in a room, a player whose health runs out goes down instead of dying. Your hotdog body lies on the ground where you fell and you watch it from a step back. A panel counts down to the normal respawn (30 s), and you can hold B or Y to give up. Held items drop.
+- Revive: put an empty hand on a downed teammate's chest and hold the trigger for 3 s. The text over the body shows how far along you are. They get up where their body lies with 30% health.
+- Melee on players (PvP rooms): your blades stab, slice and stick in other players the way they do in enemies, with the same cuts and sounds. A blade that cuts right through, or a blade hit that kills, takes the part off: that player is dead and can't be revived. Fists, gun butts and other heavy things hurt but never cut.
+- Finish a downed player (PvP rooms): hit them on the ground and they are dead, no revive. One bullet or blow (fist, gun butt, anything heavy) to the head or three anywhere else does it, and so does a blade or a close grenade. Bullets and blows in the first 0.7 s after they go down don't count, so the burst that downed them doesn't finish them too.
+- Dismembered bodies: a downed body can be cut up or blown apart like an enemy's. Once it is, there's no revive and the player respawns after 3 s. In Co-op, players can't cut downed bodies, but grenades still can.
+- A respawn always resets health, hands and movement, and removes the body for everyone.
+- Fixed: letting go of a melee weapon after another player or a synced enemy had gone could stop the game's physics step, so a gun in your other hand fell to the floor (for example while putting a magazine in).
+- Fixed: in rooms where bullets fall back to the simple hit check, hits from other players did nothing after the last game update.
+- Fixed: buttons on the Online page looked highlighted until you pointed at them. They now light up only while you point.
+- Fixed: after Multiplayer was reloaded or updated, some wrist menu tabs could miss a page switch.
+- Fixed: a joined player's body could hang bent over, pushed by an invisible backpack.
+- Recognises the latest official mod releases.
+- Plays only with 0.18.0: a player on an older version would see a downed player as dead and couldn't revive them.
+
 ## 0.17.4 (2026-12-12)
 
 - Other players' health shows as a row of hotdogs under their name, like the health bar on your wrist menu, instead of a number. It fills from the left, shows only when they are hurt, faces you and fades with the name tag.

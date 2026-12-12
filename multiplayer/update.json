@@ -1,11 +1,11 @@
-FGUPD1 MEYCIQC0rFFlxyFKPQkk696SC/K+fjyKso7zGJf2+CygZeQlKwIhAJ6c9PLjcDW+FfamscN1iPscIHeHqweLZ2i4qG0IgvJU
+FGUPD1 MEYCIQCXVqH59qG//DLeG0r7M0hT8Ut1YkvdgFqK7uJDTUZougIhAJqigFYkUXs1LkGu0N/YtSybmT5e/ZjFmN7AidtAl7Za
 {
  "id": "furryguns.multiplayer",
- "version": "0.17.4",
- "netver": "0.12.0",
- "zip": "h3mp2-0.17.4.zip",
- "size": 960614,
- "sha256": "e3f85a5de48c649ef1cb991d59ee015661b8051142046fc088f45e61ce6a4545",
- "notes": "Other players' health shows as hotdogs under their name",
+ "version": "0.18.0",
+ "netver": "0.18.0",
+ "zip": "h3mp2-0.18.0.zip",
+ "size": 1025905,
+ "sha256": "737eb690c9945bf7dc61188d30da94a9b83b517970de565e271e0dfe32d41fde",
+ "notes": "Downed players and reviving, blades cut players. Everyone needs 0.18.0.",
  "date": "2026-12-12"
 }
