@@ -2,6 +2,15 @@
 
 Newest first. Every version stays downloadable as `h3mp2-<version>.zip` in this folder.
 
+## 0.17.0 (2026-12-12)
+
+- Smoother players: the delay other players are drawn with now follows each connection (70-350 ms) instead of a fixed 100 ms, changes gently, and a late update is bridged for a moment, so players no longer freeze and jump on a bumpy connection. Heads and hands move along smooth curves.
+- Shots use the same timing as the player, so they stay in sync with their gun.
+- Tracer rounds: other players now see your tracers as a glowing streak in that round's own colour, until it hits a wall. Before, they saw none.
+- Safer mods from other players: an OFFICIAL tag for unchanged released mods, a red CHANGED COPY tag for a mod that uses an official mod's name with other files (not picked unless you pick it), and a changed copy can never replace your official copy, not even as an "update".
+- Fixes: grenade blasts, bullet impacts and doors from another level no longer affect yours; shots fired outside a room are no longer sent in a burst when you join; joiners see each other's fingers; a player who reconnects gets the whole room again.
+- Plays with 0.12.0 to 0.16.2 (older versions just don't see the tracer streaks or the new tags).
+
 ## 0.16.2 (2026-12-12)
 
 - Fixed a cause of random game crashes, often when the headset paused or a minute or so after the game started. Multiplayer talks to Android's Java for voice chat, pictures and update checks, and the online service (EOS) does too; the way those calls were made could leave the game in a broken state that crashed it later. All of them are made the safe way now.

@@ -1,11 +1,11 @@
-FGUPD1 MEUCIQCDp1IgYu7OCKwwdgHNUChfmN5ohCtosq+JJltQ9AHSfwIgfuvqvx5oLssFh514P604+7qlP+yPpxQbXqpXA/ltllQ=
+FGUPD1 MEUCIF/g5W6/W226sZr2BItzfRuadOyW8s+ZxvxgEYYaigIBAiEAk2go77yHqWb24IBT99uZssG//pEQkR3bkW/PvUfwer8=
 {
  "id": "furryguns.multiplayer",
- "version": "0.16.2",
+ "version": "0.17.0",
  "netver": "0.12.0",
- "zip": "h3mp2-0.16.2.zip",
- "size": 926943,
- "sha256": "5a825f0a2c47ee4517492dc754af3cc17cb8ce43699a23118e86e20560a214c5",
- "notes": "Crash fix: random crashes (often when the headset paused) are fixed.",
+ "zip": "h3mp2-0.17.0.zip",
+ "size": 948519,
+ "sha256": "dd62c7a2604fbcf6a1703f2023bd847d8838ff27a229a02c7ba8e850c784050f",
+ "notes": "Smoother players, tracer streaks, OFFICIAL and CHANGED COPY tags for shared mods, fixes",
  "date": "2026-12-12"
 }
