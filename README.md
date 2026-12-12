@@ -13,6 +13,7 @@ version, the mod's Online page offers it; nothing installs until the player taps
 <!-- versions -->
 All versions (newest first; what changed: [multiplayer/CHANGELOG.md](multiplayer/CHANGELOG.md)):
 
+- [0.17.3](multiplayer/h3mp2-0.17.3.zip)
 - [0.17.2](multiplayer/h3mp2-0.17.2.zip)
 - [0.17.1](multiplayer/h3mp2-0.17.1.zip)
 - [0.17.0](multiplayer/h3mp2-0.17.0.zip)

@@ -1,11 +1,11 @@
-FGUPD1 MEUCIQDpVPD8bd4TbHqGyzoGPA0yVFNZC9wdS4G06Q6p3EralwIgAnWjN13pKrN7eJ42kyIvifElKdhUVVP6MerBfybbKgQ=
+FGUPD1 MEQCIGP/y9MjLzcoXrGde5moEgSW53WU/VHHsUxT2m7/w8/TAiBB6prr/SdsaMkHK9kWN5qx31WQweYNnAn0XsYye6fenw==
 {
  "id": "furryguns.multiplayer",
- "version": "0.17.2",
+ "version": "0.17.3",
  "netver": "0.12.0",
- "zip": "h3mp2-0.17.2.zip",
- "size": 950282,
- "sha256": "761975554efcfb7b75b37ec1d963afe5163625ad7d29da98ac2f5ed31b59962f",
- "notes": "One more official mod; newest official releases listed. Plays with 0.12.0-0.17.1.",
+ "zip": "h3mp2-0.17.3.zip",
+ "size": 950571,
+ "sha256": "3633cc78cbdb30805422a56aa5efb0812f84a6fc3edcfc9be5812b90a425e1f1",
+ "notes": "Newest official release on the built-in list. Plays with 0.12.0-0.17.2.",
  "date": "2026-12-12"
 }
