@@ -1,11 +1,11 @@
-FGUPD1 MEUCIAD9CpNJurM+fIw7hc2YhDHVtf1L9hDWKlMNKJ5WzWhwAiEA0vvTG9nnm9V+eeOR/Nvkm0pRq2jf+Q9eJMV4dgi6xv4=
+FGUPD1 MEYCIQC0rFFlxyFKPQkk696SC/K+fjyKso7zGJf2+CygZeQlKwIhAJ6c9PLjcDW+FfamscN1iPscIHeHqweLZ2i4qG0IgvJU
 {
  "id": "furryguns.multiplayer",
- "version": "0.17.3",
+ "version": "0.17.4",
  "netver": "0.12.0",
- "zip": "h3mp2-0.17.3.zip",
- "size": 950741,
- "sha256": "0c19b97dfdd28a176c30e01d7163320a0d576c0779bd7b69a0871e72a5a19b69",
- "notes": "One more official mod id; newest releases built in. Plays with 0.12.0-0.17.2.",
+ "zip": "h3mp2-0.17.4.zip",
+ "size": 960614,
+ "sha256": "e3f85a5de48c649ef1cb991d59ee015661b8051142046fc088f45e61ce6a4545",
+ "notes": "Other players' health shows as hotdogs under their name",
  "date": "2026-12-12"
 }
