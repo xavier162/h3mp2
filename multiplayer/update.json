@@ -1,11 +1,11 @@
-FGUPD1 MEUCIF/g5W6/W226sZr2BItzfRuadOyW8s+ZxvxgEYYaigIBAiEAk2go77yHqWb24IBT99uZssG//pEQkR3bkW/PvUfwer8=
+FGUPD1 MEYCIQCJdKmW65q+ZtBGUd5/WY9avq8HHumIhczHat6p7naOygIhAIa5pqS1Zb7bfrXRF22Ar6bHyuoSSsazBGm5sNaN6eLA
 {
  "id": "furryguns.multiplayer",
- "version": "0.17.0",
+ "version": "0.17.1",
  "netver": "0.12.0",
- "zip": "h3mp2-0.17.0.zip",
- "size": 948519,
- "sha256": "dd62c7a2604fbcf6a1703f2023bd847d8838ff27a229a02c7ba8e850c784050f",
- "notes": "Smoother players, tracer streaks, OFFICIAL and CHANGED COPY tags for shared mods, fixes",
+ "zip": "h3mp2-0.17.1.zip",
+ "size": 949383,
+ "sha256": "5dd0dfea370f5664e1c9034656c3d133b6277b23016e4551a4ff8e0b35996fb2",
+ "notes": "Safer room mods: one more official mod, official tags with older hosts",
  "date": "2026-12-12"
 }
