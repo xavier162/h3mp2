@@ -1,0 +1,88 @@
+# Patch notes
+
+Newest first. Versions from 0.19.0 on are downloadable as `h3mp2-<version>.zip` in this folder; older ones are retired.
+
+## 0.19.0 (2026-12-13)
+
+- New name: the mod is now called H3VRMP Multiplayer everywhere.
+- Works with game updates 20261124C and 20261204F.
+- Install this one by hand once: versions before 0.19.0 can't update themselves to it, because the mod's id changed. Remove the old Multiplayer first, then use Import ZIP. Later updates install themselves again.
+- Plays only with 0.19.0: everyone in a room needs it.
+
+## 0.18.1 (2026-12-13)
+
+- In a room nothing pauses the game any more: not the pause menu, not the headset's own menu. Before, time stopped for that one player, and when it was the host, also for the enemies and respawns they run for everyone. The menus still open, so you can still leave. You can still be hit while you look at them. Pausing works again as soon as you leave the room.
+- Plays with 0.18.0.
+
+## 0.18.0 (2026-12-12)
+
+- Downed, not dead: in a room, a player whose health runs out goes down instead of dying. Your hotdog body lies on the ground where you fell and you watch it from a step back. A panel counts down to the normal respawn (30 s), and you can hold B or Y to give up. Held items drop.
+- Revive: put an empty hand on a downed teammate's chest and hold the trigger for 3 s. The text over the body shows how far along you are. They get up where their body lies with 30% health.
+- Melee on players (PvP rooms): your blades stab, slice and stick in other players the way they do in enemies, with the same cuts and sounds. A blade that cuts right through, or a blade hit that kills, takes the part off: that player is dead and can't be revived. Fists, gun butts and other heavy things hurt but never cut.
+- Finish a downed player (PvP rooms): hit them on the ground and they are dead, no revive. One bullet or blow (fist, gun butt, anything heavy) to the head or three anywhere else does it, and so does a blade or a close grenade. Bullets and blows in the first 0.7 s after they go down don't count, so the burst that downed them doesn't finish them too.
+- Dismembered bodies: a downed body can be cut up or blown apart like an enemy's. Once it is, there's no revive and the player respawns after 3 s. In Co-op, players can't cut downed bodies, but grenades still can.
+- A respawn always resets health, hands and movement, and removes the body for everyone.
+- Fixed: letting go of a melee weapon after another player or a synced enemy had gone could stop the game's physics step, so a gun in your other hand fell to the floor (for example while putting a magazine in).
+- Fixed: in rooms where bullets fall back to the simple hit check, hits from other players did nothing after the last game update.
+- Fixed: buttons on the Online page looked highlighted until you pointed at them. They now light up only while you point.
+- Fixed: after Multiplayer was reloaded or updated, some wrist menu tabs could miss a page switch.
+- Fixed: a joined player's body could hang bent over, pushed by an invisible backpack.
+- Recognises the latest official mod releases.
+- Plays only with 0.18.0: a player on an older version would see a downed player as dead and couldn't revive them.
+
+## 0.17.4 (2026-12-12)
+
+- Other players' health shows as a row of hotdogs under their name, like the health bar on your wrist menu, instead of a number. It fills from the left, shows only when they are hurt, faces you and fades with the name tag.
+- Plays with 0.12.0 to 0.17.3.
+
+## 0.17.3 (2026-12-12)
+
+- One more official mod id, and the newest released official mods are on the built-in list, so they show OFFICIAL even in a room whose host has an older version.
+- Plays with 0.12.0 to 0.17.2.
+
+## 0.17.2 (2026-12-12)
+
+- One more official mod: a copy that uses its name with other files is tagged CHANGED COPY and can never replace your official copy.
+- The newest released official mods are on the built-in list too, so they show OFFICIAL even in a room whose host has an older version.
+- Plays with 0.12.0 to 0.17.1.
+
+## 0.17.1 (2026-12-12)
+
+- One more official mod: a copy that uses its name with other files is tagged CHANGED COPY and can never replace your official copy.
+- The newest released official mods are on the built-in list too, so they show OFFICIAL even in a room whose host has an older version (which sends no signature).
+- Plays with 0.12.0 to 0.17.0.
+
+## 0.17.0 (2026-12-12)
+
+- Smoother players: the delay other players are drawn with now follows each connection (70-350 ms) instead of a fixed 100 ms, changes gently, and a late update is bridged for a moment, so players no longer freeze and jump on a bumpy connection. Heads and hands move along smooth curves.
+- Shots use the same timing as the player, so they stay in sync with their gun.
+- Tracer rounds: other players now see your tracers as a glowing streak in that round's own colour, until it hits a wall. Before, they saw none.
+- Safer mods from other players: an OFFICIAL tag for unchanged released mods, a red CHANGED COPY tag for a mod that uses an official mod's name with other files (not picked unless you pick it), and a changed copy can never replace your official copy, not even as an "update".
+- Fixes: grenade blasts, bullet impacts and doors from another level no longer affect yours; shots fired outside a room are no longer sent in a burst when you join; joiners see each other's fingers; a player who reconnects gets the whole room again.
+- Plays with 0.12.0 to 0.16.2 (older versions just don't see the tracer streaks or the new tags).
+
+## 0.16.2 (2026-12-12)
+
+- Fixed a cause of random game crashes, often when the headset paused or a minute or so after the game started. Multiplayer talks to Android's Java for voice chat, pictures and update checks, and the online service (EOS) does too; the way those calls were made could leave the game in a broken state that crashed it later. All of them are made the safe way now.
+- Plays with 0.12.0 to 0.16.1.
+
+## 0.16.1 (2026-12-12)
+
+- ModNet is safe for many mods at once: all mods together get at most 1200 characters per position update. When they ask for more, they take turns, so no message can grow big enough to drop a player.
+- The update check always gets the newest update file. Before, GitHub's 5-minute cache could hide a release that had just come out.
+- MODNET.txt: how to keep a mod compatible when players have different versions of it, and the current limits (NET.mp.limits).
+- Plays with 0.12.0 to 0.16.0.
+
+## 0.16.0 (2026-12-12)
+
+- ModNet: other mods can now sync over Multiplayer without being part of it. A mod opens a channel; Multiplayer carries its small state with the position updates (and one-off messages), and the mod draws the other players' copies itself. MODNET.txt in the ZIP explains how to use it.
+- Players without a mod, or with an older Multiplayer, simply do not see that mod's things; nothing else changes.
+- Cost: nothing while no mod sends anything; a few dozen bytes per position update while one does.
+- Plays with 0.12.0 to 0.15.3.
+
+## 0.15.3 (2026-12-11)
+
+- Online updates: the mod checks for a newer version once per game start. A popup and an Update row on the Online page offer it; nothing installs until you tap Update twice, and never while you are in a room.
+- If a new version does not start, the mod puts the old one back by itself.
+- When a room runs a newer version, the Online page says to update to join it.
+- Plays with 0.12.0 to 0.15.2.

@@ -1,0 +1,11 @@
+FGUPD1 MEUCIA0r28AT0wJtgyCj85rYtpvw83nj2vRoT8kJH/L208Z4AiEA36BQzeC0gETn6UYsY7/jLw6S8yZs1unaBzrbOnINi10=
+{
+ "id": "h3vrmp.multiplayer",
+ "version": "0.19.0",
+ "netver": "0.19.0",
+ "zip": "h3mp2-0.19.0.zip",
+ "size": 1042391,
+ "sha256": "ff2c2617c3927e31d9eb9910077774e3f2c7da565a6a6d849c59220189ce5755",
+ "notes": "New name: H3VRMP. Works with game updates 20261124C and 20261204F",
+ "date": "2026-12-13"
+}
