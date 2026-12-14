@@ -23,6 +23,7 @@ project and is not covered by this license.
 <!-- versions -->
 All versions (newest first; what changed: [multiplayer/CHANGELOG.md](multiplayer/CHANGELOG.md)):
 
+- [0.20.1](multiplayer/h3mp2-0.20.1.zip)
 - [0.20.0](multiplayer/h3mp2-0.20.0.zip)
 - [0.19.0](multiplayer/h3mp2-0.19.0.zip)
 <!-- /versions -->

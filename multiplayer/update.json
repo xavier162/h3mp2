@@ -1,11 +1,11 @@
-FGUPD1 MEUCIDQo/wlLNsFVPfqg2NijSfHJAWNdS/0ve9g1miZk04qvAiEAv3FUdooh0aLHMBrM9Cmc+/r+aMdRJ6k28iP/hxfi6yY=
+FGUPD1 MEUCIQD0TSrqOL9LbHWuV76A5ZuWT7BqNWQNxen+tDY1UvwNzgIgchmn/jzimXa6SVE60BZWNAAcyhbw32QAanWHHs04Avc=
 {
  "id": "h3vrmp.multiplayer",
- "version": "0.20.0",
+ "version": "0.20.1",
  "netver": "0.19.0",
- "zip": "h3mp2-0.20.0.zip",
- "size": 1132915,
- "sha256": "aca86b7d7c239fe2356e6b4ad2b101a34b5dbfb742420240fec02dc2e7bc427f",
- "notes": "Smoother held items, no doubled items, enemy and revive fixes, melee fix for 20261210B",
- "date": "2026-12-14"
+ "zip": "h3mp2-0.20.1.zip",
+ "size": 1346855,
+ "sha256": "c06bc0c69d1f8313d53f3494d5332f7c8b57b42025d4975c1650bb7b05787e51",
+ "notes": "Work a gun someone else holds: rack, pump, load, safeties, magazines and breaches.",
+ "date": "2026-12-15"
 }

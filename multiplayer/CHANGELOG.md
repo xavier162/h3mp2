@@ -2,6 +2,13 @@
 
 Newest first. Versions from 0.19.0 on are downloadable as `h3mp2-<version>.zip` in this folder; older ones are retired.
 
+## 0.20.1 (2026-12-15)
+
+- You can work a gun someone else is holding, as if it were in your own hands: rack its slide or charging handle, pump it, cycle its bolt, flip its fire selector, take its magazine out, put rounds or a speedloader in, open and shut a break-action or a revolver's cylinder, cock its hammer, and take a round back out of an open breach.
+- The holder's own gun does the work, so safeties and locks behave as on the real gun (a Skorpion on safe can't be racked).
+- For this the host and both players need 0.20.1. Plays with 0.19.0 and 0.20.0, which just don't get it.
+- Tested in VR with: Python revolver, M1911A1 and other pistols, Model 37, Contender G2, Coach Gun, derringers, Throwback single shotguns, Vz61 and Vz68 Skorpion, Sterling Mk4, Mk5 and Mk7, P90 (both), Ruger 10/22, M4A1, S2000, Sharps pepperbox, AK lever selector, M24.
+
 ## 0.20.0 (2026-12-14)
 
 - Held guns and items follow the hand smoothly instead of sliding and trailing behind.
