@@ -14,6 +14,12 @@ version, the mod's Online page offers it; nothing installs until the player taps
 - `multiplayer/h3mp2-<version>.zip` - the mod (stored, uncompressed ZIP). To install it by hand, use the game's Mods
   page (Import ZIP). Coming from a version before 0.19.0: remove the old Multiplayer first; it cannot update itself to this one.
 
+## License
+
+The Multiplayer mod is free software under the [GNU General Public License v3.0](LICENSE). The source of its one
+compiled part, `pfp_tool.dex`, is in [source/pfp_tool](source/pfp_tool). The mod loader (Footlong Patcher) is a separate
+project and is not covered by this license.
+
 <!-- versions -->
 All versions (newest first; what changed: [multiplayer/CHANGELOG.md](multiplayer/CHANGELOG.md)):
 
