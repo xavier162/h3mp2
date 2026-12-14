@@ -2,6 +2,22 @@
 
 Newest first. Versions from 0.19.0 on are downloadable as `h3mp2-<version>.zip` in this folder; older ones are retired.
 
+## 0.20.0 (2026-12-14)
+
+- Held guns and items follow the hand smoothly instead of sliding and trailing behind.
+- Taking a gun from someone keeps its magazine, and everyone sees the real rounds in it.
+- No more doubled guns, magazines or rounds when two players grab the same thing.
+- Used-up, exploded and pocketed items disappear for everyone within about a quarter second.
+- Everyone can drag and push enemies, not only the host. Enemies go for every player.
+- Reviving is more reliable: each helper has their own 3 seconds and lost revives are sent again.
+- No damage in the first 5 seconds after arriving in a level.
+- You can put a magazine into a gun someone else is holding.
+- Fixed items that turned invisible for others, hung in mid-air, or fell out of the level for ever.
+- Lids and doors no longer open and close by themselves.
+- Less work per frame for enemies fighting players.
+- Melee hits on enemies reach the other players again on game update 20261210B.
+- Plays with 0.19.0. For the fixes the host should have 0.20.0, and it is best if everyone does.
+
 ## 0.19.0 (2026-12-13)
 
 - New name: the mod is now called H3VRMP Multiplayer everywhere.
