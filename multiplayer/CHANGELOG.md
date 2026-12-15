@@ -2,6 +2,17 @@
 
 Newest first. Versions from 0.19.0 on are downloadable as `h3mp2-<version>.zip` in this folder; older ones are retired.
 
+## 0.20.2 (2026-12-16)
+
+- Going on to the next bunker stage no longer empties the pockets of everyone but the host. You arrive with what you had on you and what you were holding. Only the players who follow the host need 0.20.2 for this.
+- When someone works your slide, bolt or charging handle, you see it move with their hand, also on a quick pull. It used to stay still until they let go. Both players need 0.20.2.
+- A magazine somebody else spawned goes into a gun that another player holds. Before, only magazines you spawned yourself did.
+- Putting a magazine into someone else's gun no longer makes your hand take hold of the charging handle when the magazine seats.
+- Metallic gun camos show for the other players. They used to see the plain gun.
+- Far fewer dropped frames when another player reloads.
+- The Tippy ammo terminal keeps working in a room, and the rounds it puts into a magazine show for everyone.
+- Plays with 0.19.0, 0.20.0 and 0.20.1.
+
 ## 0.20.1 (2026-12-15)
 
 - You can work a gun someone else is holding, as if it were in your own hands: rack its slide or charging handle, pump it, cycle its bolt, flip its fire selector, take its magazine out, put rounds or a speedloader in, open and shut a break-action or a revolver's cylinder, cock its hammer, and take a round back out of an open breach.

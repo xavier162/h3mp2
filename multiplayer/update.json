@@ -1,11 +1,11 @@
-FGUPD1 MEUCIQD0TSrqOL9LbHWuV76A5ZuWT7BqNWQNxen+tDY1UvwNzgIgchmn/jzimXa6SVE60BZWNAAcyhbw32QAanWHHs04Avc=
+FGUPD1 MEQCIA6+LeJ1AloYJHKvF4ZRquD0ncRLdxfrlINWRFkjgy7ZAiAKIwhbfm6eRt2vkT7IpwT8xU05Y3l+jGxt4h5rlrMFvA==
 {
  "id": "h3vrmp.multiplayer",
- "version": "0.20.1",
+ "version": "0.20.2",
  "netver": "0.19.0",
- "zip": "h3mp2-0.20.1.zip",
- "size": 1346855,
- "sha256": "c06bc0c69d1f8313d53f3494d5332f7c8b57b42025d4975c1650bb7b05787e51",
- "notes": "Work a gun someone else holds: rack, pump, load, safeties, magazines and breaches.",
- "date": "2026-12-15"
+ "zip": "h3mp2-0.20.2.zip",
+ "size": 1373652,
+ "sha256": "87cf2cd797d87cb995f460a17a538fc40a6bf98a0127209feccd4fcebed20f81",
+ "notes": "Keep your items at the next bunker stage, see bolts move by hand, fewer frame drops.",
+ "date": "2026-12-16"
 }
