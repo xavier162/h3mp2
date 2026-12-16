@@ -1,6 +1,6 @@
 # Patch notes
 
-Newest first. Versions from 0.19.0 on are downloadable as `h3mp2-<version>.zip` in this folder; older ones are retired.
+Newest first. Only the newest version is downloadable here.
 
 ## 0.20.2 (2026-12-16)
 
