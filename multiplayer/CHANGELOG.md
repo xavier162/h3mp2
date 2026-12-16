@@ -2,6 +2,12 @@
 
 Newest first. Only the newest version is downloadable here.
 
+## 0.20.6 (2026-12-16)
+
+- Multiplayer says OFFICIAL on the Mods page again. After the online update to 0.20.5 it said CHANGED COPY, because a file that 0.20.5 no longer has was left in its folder. Nothing was wrong with the mod itself. The file is cleaned up within two minutes of the update.
+- Blocking a player or marking a mod as private made it a CHANGED COPY too. Your block list and private mods are kept.
+- Plays with 0.19.0 to 0.20.5.
+
 ## 0.20.5 (2026-12-16)
 
 - A friend whose game closed and who comes straight back is seen by everyone at once. They could stay invisible for as long as they had played before, and mods and pictures stopped loading for them.

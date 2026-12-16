@@ -1,11 +1,11 @@
-FGUPD1 MEQCIAbQlZ2UJK13XLUtfnbwtQitc8rSbpP4ZGw9adyAmfDkAiAGZnewb9IO3VyEh71ppTo/Fmh/qjDjbPbiBXU+Os6R7g==
+FGUPD1 MEYCIQCCIqEWfvk0bvwqMmFBAyh/onQPAbFub4OGkPcjy9FHAAIhAPqMEJ8kr7VA6YPnwmslxx9U4lDA5JQoOBP0orVFxMCo
 {
  "id": "h3vrmp.multiplayer",
- "version": "0.20.5",
+ "version": "0.20.6",
  "netver": "0.19.0",
- "zip": "h3mp2-0.20.5.zip",
- "size": 1458363,
- "sha256": "f0355f6b3f0e8268835a7d059c0165cedcc8e8cf334b141a4817f3d37ebafb8c",
- "notes": "No more floating items, shorter freezes after loading, safer updates, coming back works",
+ "zip": "h3mp2-0.20.6.zip",
+ "size": 1460322,
+ "sha256": "6e07d1c49b2451a0a0d0aead54f1cc858fd336bb9b50eaae8d7d3cbb5a84e18b",
+ "notes": "Says OFFICIAL again on the Mods page instead of CHANGED COPY",
  "date": "2026-12-16"
 }
