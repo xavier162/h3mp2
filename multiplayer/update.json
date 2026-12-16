@@ -1,11 +1,11 @@
-FGUPD1 MEUCIQCP2WQ/DVI0huov7RUzsxi6keskYKpC/dv/mgefCvvGWgIgC47OvRVeyEohrgXA+fDkvS9blRq+CbYRShu16xhOr/Y=
+FGUPD1 MEYCIQC7oXg6VfmP8xNegd5LO4uHOsSWV/pBL3PRph8lsb5hxwIhALpXHqtsn81UmFTBSlvNMx/5nSkQORWRMbiiAvHsYYkx
 {
  "id": "h3vrmp.multiplayer",
- "version": "0.20.3",
+ "version": "0.20.4",
  "netver": "0.19.0",
- "zip": "h3mp2-0.20.3.zip",
- "size": 1423823,
- "sha256": "bacc8bc4515ad34205e2f330c8f28f7900d40d43bfb34bd839eed6626a1b63d1",
- "notes": "Item, level and racking fixes, player page, kick and block, private mods",
+ "zip": "h3mp2-0.20.4.zip",
+ "size": 1457254,
+ "sha256": "41b2c32689c056d2896854e505dedbfb31085e476365c1632020b74e0b605553",
+ "notes": "Level loading, magazines, racking, given items, stash, recycler and vendor fixes",
  "date": "2026-12-16"
 }

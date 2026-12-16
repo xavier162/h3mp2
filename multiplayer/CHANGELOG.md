@@ -2,6 +2,28 @@
 
 Newest first. Only the newest version is downloadable here.
 
+## 0.20.4 (2026-12-16)
+
+- Going on to the next bunker stage takes everyone along once. Players could go through the loading screen several times: their game was fetched again while it was still building the level, or went to the scoreboard twice.
+- A friend who loses the connection while a level loads comes back into that level once. They could be put in the loading screen again and again.
+- A slow load no longer drops a player from the room.
+- When Epic's servers lose your room, you stay the host and everyone stays in. It said "hosting" again before, and for that time nothing was synced.
+- At the scoreboard the host continues for everyone. Another player who presses Continue is told so. Someone who is there before the host waits for them, or presses Continue to go back to the host's level.
+- Magazines go into another player's gun and stay there. The picture of the magazine in their hand could go in first, and the real one then fell out.
+- Your own magazine stays in your gun when someone else reloads theirs.
+- Guns no longer leave a copy hanging in the air when a magazine goes in or an attachment is put on.
+- A quick rack of someone else's gun loads it, also when its slide was locked back. Both fixes work for every gun.
+- A handful of rounds no longer multiplies for the host every time it changes. That made the game slower the longer it ran. Levels with many placed props also cost less.
+- What you drop in the first seconds of a new level no longer disappears.
+- Gloves and other things a friend gave you stay yours. They were gone after the next level, because the game saved them empty. The same happened to what you put in your stash right after someone gave it to you.
+- Your stash only takes your own things. What another player put in theirs could show up in yours, where it did not work.
+- Recycling uses an item up for everyone. Other players could recycle the same item again and again.
+- Vendors are shared: you see the recycler and the shelf open and close, and the app on the screen change, when another player uses them.
+- Ammo terminals show how much is left when another player used them.
+- Less stutter for the host in places full of enemies.
+- Enemies no longer jerk back when a message arrives late, and those of the last level go away at once when the host moves on.
+- Plays with 0.19.0 to 0.20.3, but most of these fixes need 0.20.4 on both sides.
+
 ## 0.20.3 (2026-12-16)
 
 - Guns and items no longer freeze in the air, go missing or turn up twice for some players. Messages that came late or out of order caused it, and the host now also checks a few times a minute that everyone has the same items in the same place. Everyone in the room needs 0.20.3 for all of it.
