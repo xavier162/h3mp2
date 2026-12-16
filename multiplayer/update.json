@@ -1,11 +1,11 @@
-FGUPD1 MEQCIA6+LeJ1AloYJHKvF4ZRquD0ncRLdxfrlINWRFkjgy7ZAiAKIwhbfm6eRt2vkT7IpwT8xU05Y3l+jGxt4h5rlrMFvA==
+FGUPD1 MEUCIQCP2WQ/DVI0huov7RUzsxi6keskYKpC/dv/mgefCvvGWgIgC47OvRVeyEohrgXA+fDkvS9blRq+CbYRShu16xhOr/Y=
 {
  "id": "h3vrmp.multiplayer",
- "version": "0.20.2",
+ "version": "0.20.3",
  "netver": "0.19.0",
- "zip": "h3mp2-0.20.2.zip",
- "size": 1373652,
- "sha256": "87cf2cd797d87cb995f460a17a538fc40a6bf98a0127209feccd4fcebed20f81",
- "notes": "Keep your items at the next bunker stage, see bolts move by hand, fewer frame drops.",
+ "zip": "h3mp2-0.20.3.zip",
+ "size": 1423823,
+ "sha256": "bacc8bc4515ad34205e2f330c8f28f7900d40d43bfb34bd839eed6626a1b63d1",
+ "notes": "Item, level and racking fixes, player page, kick and block, private mods",
  "date": "2026-12-16"
 }

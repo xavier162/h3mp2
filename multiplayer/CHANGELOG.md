@@ -2,6 +2,21 @@
 
 Newest first. Only the newest version is downloadable here.
 
+## 0.20.3 (2026-12-16)
+
+- Guns and items no longer freeze in the air, go missing or turn up twice for some players. Messages that came late or out of order caused it, and the host now also checks a few times a minute that everyone has the same items in the same place. Everyone in the room needs 0.20.3 for all of it.
+- Levels are the same for everyone: what is placed by chance (loot, props, guns, doors, traps) now comes from the host's game, also after someone died and starts again.
+- Someone else racking your gun moves your bolt or slide with their hand, the whole way, also when the connection is slow. It used to wait until they were done and then jump. Both need 0.20.3 (and the host).
+- Magazines no longer disappear for a moment when someone loads or unloads another player's gun.
+- When a player dies outside the Facility, the level and its items stay. They come back where they started, with full health.
+- Mods stay as they are when you join, leave or host a room. Nothing is switched off or on any more.
+- When someone in the room has a newer official version of a mod you have, yours is updated by itself. A mod you switched off stays off. Mods made by other people still ask first.
+- Private mods (Online page, Settings): mark a mod as private and nobody is offered it or sees that you have it. A mod can also say "sync": false in its mod.json.
+- Tap a player on the Online page: mute them, set their volume, hide their mods or hide them. As the host you can also kick or block them.
+- Hosts can lock the room so nobody new joins, and let kicked or blocked players back in (Online page, Room).
+- Other players no longer show your own wounds, or black and striped skin.
+- Plays with 0.19.0 to 0.20.2, but the item, level and racking fixes need 0.20.3 on both sides.
+
 ## 0.20.2 (2026-12-16)
 
 - Going on to the next bunker stage no longer empties the pockets of everyone but the host. You arrive with what you had on you and what you were holding. Only the players who follow the host need 0.20.2 for this.
