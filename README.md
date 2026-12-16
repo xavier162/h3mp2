@@ -3,7 +3,7 @@
 H3VRMP Multiplayer: downloads and online updates for a VR multiplayer mod. Unofficial fan project, not made by or linked to the
 game's developer.
 
-**[Download the newest version](https://github.com/xavier162/h3mp2/raw/main/multiplayer/h3mp2-0.20.6.zip)** - don't unpack it; in the game: wrist menu > Mods > Import ZIP.
+**[Download the newest version](https://github.com/xavier162/h3mp2/raw/main/multiplayer/h3mp2-0.20.7.zip)** - don't unpack it; in the game: wrist menu > Mods > Import ZIP.
 You need the mod loader first: [Footlong Patcher](https://github.com/xavier162/footlong-patcher).
 
 Headsets with the mod (0.19.0 or later) check `multiplayer/update.json` once per game start. When it lists a newer
@@ -21,5 +21,5 @@ compiled part, `pfp_tool.dex`, is in [source/pfp_tool](source/pfp_tool). The mod
 project and is not covered by this license.
 
 <!-- versions -->
-Newest version: [0.20.6](multiplayer/h3mp2-0.20.6.zip). What changed: [multiplayer/CHANGELOG.md](multiplayer/CHANGELOG.md).
+Newest version: [0.20.7](multiplayer/h3mp2-0.20.7.zip). What changed: [multiplayer/CHANGELOG.md](multiplayer/CHANGELOG.md).
 <!-- /versions -->

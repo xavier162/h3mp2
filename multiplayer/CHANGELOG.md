@@ -2,6 +2,15 @@
 
 Newest first. Only the newest version is downloadable here.
 
+## 0.20.7 (2026-12-16)
+
+- Much shorter freezes right after a level loads, above all for the host with friends in the room.
+- Enemies no longer shoot at the empty spot where a friend was before they died or went to another level.
+- Doors, lids and breakables that changed while you were loading are set a few per frame, and none is forgotten. A friend who arrives also sees the doors that were opened just then.
+- Hosting with many enemies and friends costs less in every frame.
+- No more row of slow frames every 30 seconds.
+- Plays with 0.19.0 to 0.20.6.
+
 ## 0.20.6 (2026-12-16)
 
 - Multiplayer says OFFICIAL on the Mods page again. After the online update to 0.20.5 it said CHANGED COPY, because a file that 0.20.5 no longer has was left in its folder. Nothing was wrong with the mod itself. The file is cleaned up within two minutes of the update.

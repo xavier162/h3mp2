@@ -1,11 +1,11 @@
-FGUPD1 MEYCIQCCIqEWfvk0bvwqMmFBAyh/onQPAbFub4OGkPcjy9FHAAIhAPqMEJ8kr7VA6YPnwmslxx9U4lDA5JQoOBP0orVFxMCo
+FGUPD1 MEUCIDAV4PysaUpkiufZu9P94ANpWUzIm4MNp6UMGdpdP7pMAiEA9ElDeRmVgP2qhoj9S7XqlYvmhFIuM7rdBj+DaN5m0N0=
 {
  "id": "h3vrmp.multiplayer",
- "version": "0.20.6",
+ "version": "0.20.7",
  "netver": "0.19.0",
- "zip": "h3mp2-0.20.6.zip",
- "size": 1460322,
- "sha256": "6e07d1c49b2451a0a0d0aead54f1cc858fd336bb9b50eaae8d7d3cbb5a84e18b",
- "notes": "Says OFFICIAL again on the Mods page instead of CHANGED COPY",
+ "zip": "h3mp2-0.20.7.zip",
+ "size": 1470764,
+ "sha256": "1ab7207d914b08f65fe55b4aabaa2a1d0c027cf4c9079027935d5526f84698d2",
+ "notes": "Much shorter freezes after a level loads, and enemies no longer shoot at empty spots",
  "date": "2026-12-16"
 }
