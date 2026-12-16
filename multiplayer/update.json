@@ -1,11 +1,11 @@
-FGUPD1 MEYCIQC7oXg6VfmP8xNegd5LO4uHOsSWV/pBL3PRph8lsb5hxwIhALpXHqtsn81UmFTBSlvNMx/5nSkQORWRMbiiAvHsYYkx
+FGUPD1 MEQCIAbQlZ2UJK13XLUtfnbwtQitc8rSbpP4ZGw9adyAmfDkAiAGZnewb9IO3VyEh71ppTo/Fmh/qjDjbPbiBXU+Os6R7g==
 {
  "id": "h3vrmp.multiplayer",
- "version": "0.20.4",
+ "version": "0.20.5",
  "netver": "0.19.0",
- "zip": "h3mp2-0.20.4.zip",
- "size": 1457254,
- "sha256": "41b2c32689c056d2896854e505dedbfb31085e476365c1632020b74e0b605553",
- "notes": "Level loading, magazines, racking, given items, stash, recycler and vendor fixes",
+ "zip": "h3mp2-0.20.5.zip",
+ "size": 1458363,
+ "sha256": "f0355f6b3f0e8268835a7d059c0165cedcc8e8cf334b141a4817f3d37ebafb8c",
+ "notes": "No more floating items, shorter freezes after loading, safer updates, coming back works",
  "date": "2026-12-16"
 }

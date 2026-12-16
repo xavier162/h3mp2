@@ -6,7 +6,6 @@ JavaScript. It is built from the Java files here:
 - `PfpTool.java` - player pictures
 - `VoiceTool.java` - the voice chat microphone
 - `UpdateTool.java` - downloading and checking online updates
-- `CreatorTool.java` - checking the creator badge signature
 
 The mod loads the DEX at runtime from its own folder; nothing is added to the game's APK.
 

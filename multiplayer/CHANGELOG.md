@@ -2,6 +2,27 @@
 
 Newest first. Only the newest version is downloadable here.
 
+## 0.20.5 (2026-12-16)
+
+- A friend whose game closed and who comes straight back is seen by everyone at once. They could stay invisible for as long as they had played before, and mods and pictures stopped loading for them.
+- Letting go of the slide catch or bolt release on a gun someone else holds works. The message for it never arrived.
+- Players and items no longer stand still when there is a lot going on. Some messages were too big to be sent at all: a dozen items moving at once, or two guns in hand together with data of other mods.
+- When one mod of several cannot be downloaded, the others still are. They waited for ever, and no other mod could be downloaded until the game was restarted. The same happened when the host left in the middle of a download.
+- Friends hear each other when the host has voice chat switched off.
+- An update of this mod that fails or is interrupted never loses your settings and pictures.
+- An item you bring out is offered to the host again when that did not work the first time. Only you had it then.
+- Letting go of one of two identical guns shows it at once. It was invisible for a second. A gun that cannot be shown in a friend's hand is now shown where it is, not left out.
+- Items no longer hang in the air for the others when the last messages about their fall get lost. It happened to things that kept shaking a little after they landed. Where an item came to lie now always arrives, and the host checks it a few times a minute.
+- Items at rest that are turned the wrong way are put right.
+- A magazine or round you put into a friend's gun on a slow connection leaves your hand. After a few seconds without an answer you kept it as well.
+- Items that others move follow as fast at a low frame rate as at a high one.
+- No more freeze for the host when friends arrive in a level full of items and enemies: what is in it is sent a little every frame, and once for friends who arrive together.
+- Much shorter hitches right after a level loads: doors, props, items and enemies are taken in a few at a time. Finding the doors and props alone froze the game for almost a tenth of a second in a full level.
+- Fewer long frames in play too: the look at what every enemy wears and holds is spread out, new items are spread out more, and mod downloads take less time while the game is slow.
+- With shared pockets switched on: an item for a full pocket lands in front of its owner and is not lost, and pockets no longer hang in the air when a player goes away.
+- The creator badge is gone.
+- Plays with 0.19.0 to 0.20.4. Most of these fixes need 0.20.5 on the host.
+
 ## 0.20.4 (2026-12-16)
 
 - Going on to the next bunker stage takes everyone along once. Players could go through the loading screen several times: their game was fetched again while it was still building the level, or went to the scoreboard twice.
