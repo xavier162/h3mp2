@@ -2,6 +2,18 @@
 
 Newest first. Only the newest version is downloadable here.
 
+## 0.20.8 (2026-12-17)
+
+- The host no longer turns invisible for everyone when they die or reach the end of a level.
+- A player who could not be shown because of an error comes back by themselves, also without leaving the room.
+- One held item that cannot be sent no longer makes the whole player disappear for the others.
+- Two of the same gun in someone's hands no longer show a third one when one of them fails.
+- You no longer stand inside each other's walls when your level turns out to be another one than the host's.
+- Fewer items that hang in the air: copies that only half worked, came loose or lost their group are cleaned up.
+- Guns and magazines swapped quickly show the right one for the others.
+- New page in Settings: Something wrong? Removes left-over items, shows missing players again, and notes what happened in a log on your own headset. No names or room codes in it, nothing is sent, and it can be switched off.
+- Plays with 0.19.0 to 0.20.7.
+
 ## 0.20.7 (2026-12-16)
 
 - Much shorter freezes right after a level loads, above all for the host with friends in the room.

@@ -1,11 +1,11 @@
-FGUPD1 MEUCIDAV4PysaUpkiufZu9P94ANpWUzIm4MNp6UMGdpdP7pMAiEA9ElDeRmVgP2qhoj9S7XqlYvmhFIuM7rdBj+DaN5m0N0=
+FGUPD1 MEUCICEx+jQsHN6nhHK2N159E9/T5RtFejTinRGQ0ddGeB7ZAiEAs0SgZopwUV/aaYHO+lI+PY3JgM0ksG9Er6vO1aHTgCQ=
 {
  "id": "h3vrmp.multiplayer",
- "version": "0.20.7",
+ "version": "0.20.8",
  "netver": "0.19.0",
- "zip": "h3mp2-0.20.7.zip",
- "size": 1470764,
- "sha256": "1ab7207d914b08f65fe55b4aabaa2a1d0c027cf4c9079027935d5526f84698d2",
- "notes": "Much shorter freezes after a level loads, and enemies no longer shoot at empty spots",
- "date": "2026-12-16"
+ "zip": "h3mp2-0.20.8.zip",
+ "size": 1510652,
+ "sha256": "bf6a0af74fcf60c940343b0e20cf956282898a6df9cc7d146749fa20ac56b5c2",
+ "notes": "Hosts no longer turn invisible, fewer hanging items, new Something wrong? page",
+ "date": "2026-12-17"
 }
