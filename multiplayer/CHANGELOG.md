@@ -2,6 +2,16 @@
 
 Newest first. Only the newest version is downloadable here.
 
+## 0.20.10 (2026-12-17)
+
+- Joining: "No answer from the host" over and over. Every try went straight to the host, and some networks never let that through. Now every other try goes through Epic's relay servers, after a fresh connection to Epic. The way that worked is used first the next time. Works with an older host too.
+- A host that nobody can reach (its own connection to Epic went dead) notices that somebody is waiting and opens the room again, with the same code.
+- A copy of a friend's gun no longer hangs in the air after a magazine or attachment goes on or comes off. The old copy is put away and now stays away.
+- Guns with many pieces (a full set of attachments) are shown to the others. Until now they got no change of such a gun, or never saw it.
+- The host in a campaign level is seen by everyone again. If the host's game says "loading" for good, the level counts after half a minute, and the others show a host who stays at "loading" after 4 s, also one who was there for a moment first.
+- The log and its page in the settings are gone.
+- Plays with 0.19.0 to 0.20.9.
+
 ## 0.20.9 (2026-12-17)
 
 - Joining: a place in the room is no longer kept for someone who was refused (another version, kicked, a locked room). In a room for two they could keep everyone else out for as long as they tried.

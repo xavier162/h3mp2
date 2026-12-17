@@ -1,11 +1,11 @@
-FGUPD1 MEYCIQDFr7tWn6PKsQxwm29WJO8VZ7jCQjpIXtFGULTZpSkHeAIhAJOxZbtLPVy0KJ+lXzGqiUHmFod2onqC06BdDKDzeqRC
+FGUPD1 MEUCIQD+KvWwhfHB1E/MrI6QS5RKqbf3NDwRJdap5Imu231qEgIgZw5kSCULjGf6KcPh85aPzScWTPmx4LXs/HoQZbiC28M=
 {
  "id": "h3vrmp.multiplayer",
- "version": "0.20.9",
+ "version": "0.20.10",
  "netver": "0.19.0",
- "zip": "h3mp2-0.20.9.zip",
- "size": 1531776,
- "sha256": "b8c60e8483e003793c57bf940caa18b19819330152e90fe5f61f31d69c664050",
- "notes": "Joining rooms fixed, late joiners see held guns right, selector lever fixed",
+ "zip": "h3mp2-0.20.10.zip",
+ "size": 1521288,
+ "sha256": "8ad6550cb226328ff861a8dde2e8ed39031295bea11b4f30572139da4d70055f",
+ "notes": "Joins through Epic relays, no hanging gun copies, host seen in the campaign",
  "date": "2026-12-17"
 }
