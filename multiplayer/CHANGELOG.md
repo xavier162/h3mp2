@@ -2,6 +2,21 @@
 
 Newest first. Only the newest version is downloadable here.
 
+## 0.20.9 (2026-12-17)
+
+- Joining: a place in the room is no longer kept for someone who was refused (another version, kicked, a locked room). In a room for two they could keep everyone else out for as long as they tried.
+- Changing "Max players" while hosting no longer changes who gets into the room that is open.
+- A try that comes to nothing is cleaned up on both sides, so the next one starts fresh.
+- Cancel really cancels: you could still end up in the room, or open one, a moment later.
+- Instead of "disconnected (timed out)" the menu says what is wrong: the host does not answer, the room is full, or the host did not let you in. It tries again by itself, less and less often, until you press Cancel.
+- Opening or joining a room no longer hangs for good when an answer from the Epic servers never comes.
+- Joining while others already hold guns: you get how each gun is set right away (attachments, magazine, selector, bolt). Until now that came only with the holder's next change or after up to 10 s, and the gun looked plain until then.
+- The fire selector on a friend's gun: if measuring its lever went wrong once, your hand could work it only with the buttons. It is now measured again. Moving it fast through its stops no longer loses the last one.
+- If a friend's gun could not be shown with its attachments at first, it is tried again instead of staying plain.
+- A loose piece on a friend's gun that you worked on no longer stays in the air.
+- The log also notes each step of joining. Room codes are now left out of error lines too; after a failed join one could be in the log on your own headset.
+- Plays with 0.19.0 to 0.20.8.
+
 ## 0.20.8 (2026-12-17)
 
 - The host no longer turns invisible for everyone when they die or reach the end of a level.

@@ -1,11 +1,11 @@
-FGUPD1 MEUCICEx+jQsHN6nhHK2N159E9/T5RtFejTinRGQ0ddGeB7ZAiEAs0SgZopwUV/aaYHO+lI+PY3JgM0ksG9Er6vO1aHTgCQ=
+FGUPD1 MEYCIQDFr7tWn6PKsQxwm29WJO8VZ7jCQjpIXtFGULTZpSkHeAIhAJOxZbtLPVy0KJ+lXzGqiUHmFod2onqC06BdDKDzeqRC
 {
  "id": "h3vrmp.multiplayer",
- "version": "0.20.8",
+ "version": "0.20.9",
  "netver": "0.19.0",
- "zip": "h3mp2-0.20.8.zip",
- "size": 1510652,
- "sha256": "bf6a0af74fcf60c940343b0e20cf956282898a6df9cc7d146749fa20ac56b5c2",
- "notes": "Hosts no longer turn invisible, fewer hanging items, new Something wrong? page",
+ "zip": "h3mp2-0.20.9.zip",
+ "size": 1531776,
+ "sha256": "b8c60e8483e003793c57bf940caa18b19819330152e90fe5f61f31d69c664050",
+ "notes": "Joining rooms fixed, late joiners see held guns right, selector lever fixed",
  "date": "2026-12-17"
 }
