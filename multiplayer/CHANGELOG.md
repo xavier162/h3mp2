@@ -2,6 +2,14 @@
 
 Newest first. Only the newest version is downloadable here.
 
+## 0.20.11 (2026-12-21)
+
+- PC (Venture): joining and hosting work. One ZIP for Quest and PC: it notices Venture by itself and only then switches on its PC fixes; the certificates come in the ZIP.
+- Other players' fingers are worked out only in the frames they are drawn in, and not at all while a hand is still.
+- Empty pockets of other players are no longer placed every frame; pocket items are not switched on again every frame.
+- The status file for the PC tools is written about once a minute unless those tools are installed, and is smaller.
+- Plays with 0.19.0 to 0.20.10.
+
 ## 0.20.10 (2026-12-17)
 
 - Joining: "No answer from the host" over and over. Every try went straight to the host, and some networks never let that through. Now every other try goes through Epic's relay servers, after a fresh connection to Epic. The way that worked is used first the next time. Works with an older host too.

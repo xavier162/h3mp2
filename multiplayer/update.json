@@ -1,11 +1,11 @@
-FGUPD1 MEUCIQD+KvWwhfHB1E/MrI6QS5RKqbf3NDwRJdap5Imu231qEgIgZw5kSCULjGf6KcPh85aPzScWTPmx4LXs/HoQZbiC28M=
+FGUPD1 MEYCIQCW7vDoXo+pTNnYM6cB6D4uYUA4nN+AlJgNDkUDdvZt6gIhANqVHkVplqQVLWymADvRa6ORpJJuYdR4omQtoX/XqIiX
 {
  "id": "h3vrmp.multiplayer",
- "version": "0.20.10",
+ "version": "0.20.11",
  "netver": "0.19.0",
- "zip": "h3mp2-0.20.10.zip",
- "size": 1521288,
- "sha256": "8ad6550cb226328ff861a8dde2e8ed39031295bea11b4f30572139da4d70055f",
- "notes": "Joins through Epic relays, no hanging gun copies, host seen in the campaign",
- "date": "2026-12-17"
+ "zip": "h3mp2-0.20.11.zip",
+ "size": 1750845,
+ "sha256": "a88fe036784a3b6a290df9c486f3b8f581a8b517583cacd3ff55160317e5b145",
+ "notes": "Works on PC (Venture), smoother with other players nearby",
+ "date": "2026-12-21"
 }
