@@ -2,6 +2,12 @@
 
 Newest first. Only the newest version is downloadable here.
 
+## 0.20.13 (2026-12-21)
+
+- The Mods page showed Multiplayer 0.20.11 and 0.20.12 as CHANGED COPY although nothing in them was changed: the PC certificates file that came into the ZIP in 0.20.11 was counted in the signature but not by the Mods page. 0.20.13 is signed the way the Mods page checks it, so it says OFFICIAL again.
+- Nothing else changed.
+- Plays with 0.19.0 to 0.20.12.
+
 ## 0.20.12 (2026-12-21)
 
 - Later levels run smoother for joiners: enemies the game hides (in a room you cannot see into) or that are far away are moved less often.

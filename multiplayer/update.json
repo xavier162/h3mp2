@@ -1,11 +1,11 @@
-FGUPD1 MEUCIE9Ccbkzg/yMh8UPBB6EydtyNFX7fWVsHIQ+tRKRVeerAiEA+wtRhVgPX2zkY2BPcVygPoHQVUV/HSVVXffa/VkUN88=
+FGUPD1 MEQCIEoKsfzZtIMBCFAZITgn8l9cocM35ctOl26oLXCukwxLAiBbUc3yYAR2mlXjRXEd5Ok6KKORszsIUI3uBRgtCsPrhw==
 {
  "id": "h3vrmp.multiplayer",
- "version": "0.20.12",
+ "version": "0.20.13",
  "netver": "0.19.0",
- "zip": "h3mp2-0.20.12.zip",
- "size": 1777713,
- "sha256": "b04426136db802085d0a0be05ea79d81ee37c8c378eac2dbaf7ee4e515b7f71a",
- "notes": "Smoother campaign levels, fuse boxes, knife cuts and moving camos for everyone",
+ "zip": "h3mp2-0.20.13.zip",
+ "size": 1778047,
+ "sha256": "ad10b6263ac6900fe23328ef7b0844b67f32850f80f27626c71f678b16bf3f9a",
+ "notes": "Multiplayer says OFFICIAL again on the Mods page",
  "date": "2026-12-21"
 }
