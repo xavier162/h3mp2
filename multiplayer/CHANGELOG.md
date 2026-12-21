@@ -2,6 +2,21 @@
 
 Newest first. Only the newest version is downloadable here.
 
+## 0.20.12 (2026-12-21)
+
+- Later levels run smoother for joiners: enemies the game hides (in a room you cannot see into) or that are far away are moved less often.
+- Other players and drones behind walls are moved every 6th frame instead of every frame, using the game's own room culling.
+- Finger poses that arrive unchanged are not worked out again.
+- When a camo mod is turned on or off, other players' guns are painted again.
+- Fuse boxes work for everyone: pulling a fuse switches the laser doors off for all players, and the fuse leaves the box for them too.
+- Other players you cannot see (behind walls, in another room) are not drawn until you could see them.
+- Camos on held magazines are shown to others, and so is how a camo is fitted on the gun.
+- Moving camos move for the other players too (older versions still see the still picture).
+- A magazine or attachments with a camo of their own show it for the other players too.
+- Campaign levels run smoother: the slow searches for items, doors and drones run a third as often.
+- A knife or axe cut by a joiner now cuts the part off the host's enemy too, so it comes off for everyone.
+- Plays with 0.19.0 to 0.20.11.
+
 ## 0.20.11 (2026-12-21)
 
 - PC (Venture): joining and hosting work. One ZIP for Quest and PC: it notices Venture by itself and only then switches on its PC fixes; the certificates come in the ZIP.

@@ -1,11 +1,11 @@
-FGUPD1 MEYCIQCW7vDoXo+pTNnYM6cB6D4uYUA4nN+AlJgNDkUDdvZt6gIhANqVHkVplqQVLWymADvRa6ORpJJuYdR4omQtoX/XqIiX
+FGUPD1 MEUCIE9Ccbkzg/yMh8UPBB6EydtyNFX7fWVsHIQ+tRKRVeerAiEA+wtRhVgPX2zkY2BPcVygPoHQVUV/HSVVXffa/VkUN88=
 {
  "id": "h3vrmp.multiplayer",
- "version": "0.20.11",
+ "version": "0.20.12",
  "netver": "0.19.0",
- "zip": "h3mp2-0.20.11.zip",
- "size": 1750845,
- "sha256": "a88fe036784a3b6a290df9c486f3b8f581a8b517583cacd3ff55160317e5b145",
- "notes": "Works on PC (Venture), smoother with other players nearby",
+ "zip": "h3mp2-0.20.12.zip",
+ "size": 1777713,
+ "sha256": "b04426136db802085d0a0be05ea79d81ee37c8c378eac2dbaf7ee4e515b7f71a",
+ "notes": "Smoother campaign levels, fuse boxes, knife cuts and moving camos for everyone",
  "date": "2026-12-21"
 }
